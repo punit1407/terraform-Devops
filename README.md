@@ -1,4 +1,4 @@
-# Terraform In One Shot
+# Terraform For Fresher
 This repository is your one stop solution for Terraform for DevOps Engineers 
 
 # Terraform Commands - Complete Guide
